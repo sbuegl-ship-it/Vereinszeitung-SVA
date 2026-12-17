@@ -1,0 +1,18 @@
+{
+  "name": "vereinszeitung-sva",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "extract-ads": "node scripts/extract-ad-pages.mjs",
+    "generate": "node scripts/generate-issue.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pdfkit": "^0.21.0"
+  }
+}

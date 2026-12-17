@@ -1,0 +1,32 @@
+{
+  "issueDate": "YYYY-MM-DD",
+  "season": "YYYY/YY",
+  "intro": "Kurze, belegte Begrüßung und Einordnung dieser Ausgabe.",
+  "nextMatches": [],
+  "departments": [
+    {
+      "name": "Fußball",
+      "status": "no_update",
+      "note": "Durch aktuelle Recherche zu ersetzen.",
+      "items": []
+    },
+    {
+      "name": "Handball",
+      "status": "no_update",
+      "note": "Durch aktuelle Recherche zu ersetzen.",
+      "items": []
+    },
+    {
+      "name": "Turnen/Gymnastik",
+      "status": "no_update",
+      "note": "Durch aktuelle Recherche zu ersetzen.",
+      "items": []
+    },
+    {
+      "name": "Aikido",
+      "status": "no_update",
+      "note": "Durch aktuelle Recherche zu ersetzen.",
+      "items": []
+    }
+  ]
+}

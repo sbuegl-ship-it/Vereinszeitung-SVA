@@ -1,0 +1,4 @@
+node_modules/
+output/
+issue-data.json
+npm-debug.log*
